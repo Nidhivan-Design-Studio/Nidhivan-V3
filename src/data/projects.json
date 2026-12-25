@@ -1,28 +1,29 @@
 [
   {
     "id": 1,
-    "slug": "concrete-oasis",
-    "title": "Concrete Oasis",
-    "subtitle": "Subtropical Architecture Balanced with Modern Geometry",
+    "slug": "guarav-ji-residence",
+    "title": "GUARAV JI RESIDENCE ",
+    "subtitle": "A Home Away From Home",
     "category": "Residential Estate",
-    "location": "Berlin, Germany",
-    "area": "9,100 sq ft",
-    "year": "2024",
+    "location": "NARELA, NCR",
+    "area": "1,200 sq. ft",
+    "year": "2026",
     "status": "Completed",
-    "image": "/matrix/Tropical Modern.jpg",
+    "image": "/uploads/1798180098845-Picture1.jpg",
     "gallery": [
-      "/matrix/Tropical Modern.jpg",
-      "/Landscape.png",
-      "/residential.png",
-      "/matrix/Q3_B Outdoors (Courtyard, shaded terrace).jpg"
+      "/uploads/1798180116682-Picture4.jpg",
+      "/uploads/1798180147912-Picture2.jpg",
+      "/uploads/1798180164275-Picture5.jpg",
+      "/uploads/1798180171067-Picture6.jpg",
+      "/uploads/1798180176077-Picture3.jpg"
     ],
-    "description": "A bold synthesis of exposed concrete planes, deep cantilevered verandas, and lush cascading greenery. Concrete Oasis redefines sustainable estate living in a contemporary European context.",
-    "concept": "Designed around passive climate cooling and thermal mass, the house uses deep overhangs to shield interior living volumes from harsh summer heat while inviting soft filtered daylight all year round.",
+    "description": "A 3BHK apartment envisioned as a luxurious getaway — a space designed for celebrations, social gatherings and relaxed vacations, while also serving as comfortable accommodation for the client's visiting guests and office associates.\nThe client wanted an environment that felt more like a holiday retreat than a conventional residence — luxurious yet relaxed, sophisticated yet inviting.",
+    "concept": "To preserve the essence of a vacation home, we turned towards a fusion of Japandi design and minimalism — a design language that celebrates simplicity, natural materials and understated elegance.\n\nThe idea was to move away from the conventional language of residential interiors and create a space that feels more like a boutique holiday retreat — warm, relaxed and sophisticated.",
     "highlights": [
-      "Green roof gardens integrated with rainwater catchment systems",
-      "Cantilevered swimming pool seamlessly aligned with the horizon",
-      "Deep verandas creating comfortable outdoor living zones",
-      "Locally sourced aggregate stone masonry"
+      "Natural & Earthy",
+      "Understated Luxury",
+      "Minimal & Functional",
+      "Relaxed & Inviting."
     ],
     "materials": [
       "Architectural Concrete",
